@@ -41,7 +41,7 @@
 
 ---
 
-### My Online Courses
+### My Authored Online Courses
 
 - [Resampling, Selection and Splines](https://www.coursera.org/learn/resampling-selection-and-splines)
 - [Trees, SVM and Unsupervised Learning](https://www.coursera.org/learn/trees-svm-and-unsupervised-learning)
